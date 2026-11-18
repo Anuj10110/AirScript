@@ -179,4 +179,4 @@ The next development phase focuses on improving recognition accuracy using real-
 
 ---
 
-**Developed by Anuj Taneja**
+**Developed by Anuj Taneja and Madhur Shukla**
